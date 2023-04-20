@@ -6,6 +6,12 @@
     - Testing
     - Graphing
 
+## Relay testing
+- Check if relay test_mode is on
+- Go through active pins and turn them on/off for 5 seconds each
+- print during each test
+- turn test_mode false and run normally
+
 ## Updates/git attributes
 - git.ignore data and put it back in the code directory
 - figure out how updating works and implement it
