@@ -6,6 +6,9 @@
     - Testing
     - Graphing
 
+## Updates/git attributes
+- git.ignore data and put it back in the code directory
+- figure out how updating works and implement it
 
 ## Alerts:
 - if an element is on too long, send alarm
