@@ -25,13 +25,11 @@
 
 
 ## Bot:
-- implement graph responses, allowing for more time options on request. 
-    - may tie into advanced alerts requests
+- help command to describe uses
 
 ### Graph:
-- request "graph X"    
-    - X days, weeks, months, years desired               
-- temp/hum
+- Current database data capture only grabs 50 datapoints. Need to make an alternative that takes more for graphing.
+- Figure out how to limit xticks reasonably.
 
 
 ## Bot Set-up
